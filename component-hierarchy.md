@@ -33,11 +33,11 @@
   + Components:
     + SpotIndexItem
     + State: spots[:id]
-
+![](https://raw.githubusercontent.com/doahuang/Met/master/design/spots.png)
 + SpotShowContainer + SpotShow
   + Route: /#/spots/:spotId
   + State: spots[:id]
-
+![](https://raw.githubusercontent.com/doahuang/Met/master/design/spot_booking_review.png)
 ## Reviews
 + ReviewIndexContainer + ReviewIndex
   + Route: /#/spots/:spotId
@@ -53,3 +53,4 @@
   + Components:
     + BookingIndexItem
     + State: bookings[:id]
+![](https://raw.githubusercontent.com/doahuang/Met/master/design/bookings.png)
