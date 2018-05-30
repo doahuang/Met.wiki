@@ -17,7 +17,7 @@
 + SessionFormContainer + SessionForm
   + Route: /#/login and /#/signup
   + State: errors.login
-
+![](https://raw.githubusercontent.com/doahuang/Met/master/design/session.png)
 ## Search
 + SearchIndexContainer + SearchIndex
   + Route: /#/
@@ -25,10 +25,10 @@
   + Components:
     + SearchIndexItem
     + State: none (will be made with separate ajax)
-
+![](https://raw.githubusercontent.com/doahuang/Met/master/design/search.png)
 ## Spots
 + SpotIndexContainer + SpotIndex
-  + Route: /#/dashboard
+  + Route: /#/
   + State: spots
   + Components:
     + SpotIndexItem
