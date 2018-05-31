@@ -6,6 +6,6 @@ Welcome to the Met wiki!
 
 + [MVP list]()
 + [Component Hierarchy with Wireframes](component-hierarchy)
-+ [Sample State]()
++ [Sample State](sample-state)
 + [Routes]()
-+ [Schema]()
++ [Schema](schema)
