@@ -9,7 +9,7 @@
 + `/spots/new` - create a spot
 + `/spots/:spotId` - spot show
 + `/spots/:spotId/edit` - update a spot
-+ `/users/:userId/bookings` - booking show
++ `/bookings` - booking show (by current user)
 
 ## HTML
 + `GET / StaticPagesController#root`
