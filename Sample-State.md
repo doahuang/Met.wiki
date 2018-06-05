@@ -7,18 +7,12 @@
       1: {
         id: 1,
         username: "Sauron",
-        imageUrl: "middle-earth/users/sauron.jpg",
-        spots: [1, 2],
-        bookings: [13], 
-        reviews: [4]
+        imageUrl: "middle-earth/users/sauron.jpg"
       },
       2: {
         id: 2,
         username: "Gandalf",
-        imageUrl: "middle-earth/users/gandalf.jpg",
-        spots: [],
-        bookings: [4, 5, 6, 25],
-        reviews: [21, 35, 90]
+        imageUrl: "middle-earth/users/gandalf.jpg"
       } 
     },
     spots: {
