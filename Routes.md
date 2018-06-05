@@ -29,6 +29,7 @@
 + `PATCH /api/spots/:id` - edit a spot
 
 ## bookings
++ `GET /api/bookings` - returns relevant bookings (by current user)
 + `POST /api/spots/:spot_id/bookings` - creates a booking
 + `DELETE /api/bookings/:id` - remove a booking
 
