@@ -6,7 +6,7 @@
 | id      | integer | not null, primary key|
 | username      | string      |  not null, indexed, unique |
 | password_digest | string      | not null |
-| image_url | string | not null |
+| image_url | string | |
 | session_token | string | not null, indexed, unique |
 
 # spots
@@ -14,11 +14,11 @@
 | ------------- |:-------------:| ------|
 | id      | integer | not null, primary key|
 | name      | string      |  not null |
-| image_url | string | not null |
+| image_url | string | |
 | latitude | float | not null |
 | longitude | float | not null |
 | location | string      | not null|
-| type | string | not null |
+| landscape | string | not null |
 | size | integer | not null |
 | price | integer | not null |
 | description | text | |
