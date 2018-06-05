@@ -17,7 +17,6 @@
 | image_url | string | |
 | latitude | float | not null |
 | longitude | float | not null |
-| location | string      | not null|
 | landscape | string | not null |
 | size | integer | not null |
 | price | integer | not null |
