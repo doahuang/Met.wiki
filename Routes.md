@@ -26,7 +26,7 @@
 + `GET /api/spots` - returns relevant spots (filtered by data/params)
 + `GET /api/spots/:id` - returns spot
 + `POST /api/spots` - creates a spot
-+ `PATCH /api/spots/:id` - edit a spot
++ `PATCH /api/spots/:id` - update a spot
 
 ## bookings
 + `GET /api/bookings` - returns relevant bookings (by current user)
