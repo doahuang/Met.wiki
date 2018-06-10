@@ -2,7 +2,7 @@ Welcome to the Met wiki!
 
 # Met Design Documents
 
-[Met Live](https://met-app.herokuapp.com/)
+[Met Live](https://met-app.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Component Hierarchy with Wireframes](component-hierarchy)
